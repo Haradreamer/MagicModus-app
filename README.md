@@ -16,6 +16,8 @@ MagicModus объединяет возможности Isle, Magic Hub, AutoFace
 
 Скачайте подписанный APK из [Releases](https://github.com/Haradreamer/MagicModus-app/releases), установите, затем включите нужные модули и выдайте только запрошенные ими разрешения. Это бета: доступность функций зависит от модели, региона и версии MagicOS. В отчёте об ошибке укажите модель телефона, регион прошивки, версию MagicOS и шаги для повторения; не прикладывайте личные данные.
 
+Если **MagicModus** вам полезен, поставьте ⭐ на [GitHub](https://github.com/Haradreamer/MagicModus-app). Это помогает развитию проекта.
+
 ## English
 
 MagicModus brings together features from Isle, Magic Hub, AutoFace, and MagicOS CN Tool in one app for HONOR / MagicOS. Modules can be enabled individually, with permissions managed in shared settings.
@@ -27,6 +29,8 @@ MagicModus brings together features from Isle, Magic Hub, AutoFace, and MagicOS 
 - **Commandor:** uses Shizuku to disable or re-enable packages, install or uninstall APKs, and set per-app languages.
 
 Download the signed APK from [Releases](https://github.com/Haradreamer/MagicModus-app/releases), install it, then enable the modules you need and grant their requested permissions. This is a beta: features vary by model, firmware region, and MagicOS version. When reporting an issue, include the device model, firmware region, MagicOS version, and steps to reproduce. Do not include personal data.
+
+If you find **MagicModus** useful, give it a ⭐ on [GitHub](https://github.com/Haradreamer/MagicModus-app). It helps the project grow.
 
 ---
 
