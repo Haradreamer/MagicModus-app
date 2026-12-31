@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#090B10" id="metaThemeColor" />
+  <title>MagicModus — расширение возможностей HONOR / MagicOS</title>
+  <meta name="description" content="MagicModus объединяет Magic Capsule, Always-On Display, жесты (Circle to Search, Gemini), скрытые настройки без root через Shizuku, виджеты, AutoClick и Commandor для смартфонов HONOR." />
+  <link rel="canonical" href="https://magicmodus.vercel.app/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon-200.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://magicmodus.vercel.app/" />
+  <meta property="og:title" content="MagicModus — Your device. Your rules." />
+  <meta property="og:description" content="Magic Capsule, Always-On, жесты, Circle to Search, скрытые настройки без root через Shizuku, виджеты и Commandor для HONOR / MagicOS." />
+  <meta property="og:image" content="https://magicmodus.vercel.app/assets/og-banner.jpg" />
+  <meta property="og:image:width" content="1344" />
+  <meta property="og:image:height" content="756" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('mm-theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+        var l = localStorage.getItem('mm-lang');
+        if (l === 'ru' || l === 'en') document.documentElement.lang = l;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-blue"></div>
+    <div class="orb orb-cyan"></div>
+  </div>
+
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="MagicModus">
+        <svg class="brand-icon" viewBox="0 0 108 108" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="104" height="104" rx="28" fill="#101014" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+          <path fill="#E5E5E7" d="M28.58 35.14 Q28.58 32.68 31.04 34.32 L49.08 44.98 L40.88 49.9 V72.04 Q40.88 74.5 38.42 74.5 H31.04 Q28.58 74.5 28.58 72.04 Z"/>
+          <path fill="#E5E5E7" d="M67.12 54.82 L78.6 48.26 Q80.24 47.44 80.24 49.08 V72.04 Q80.24 74.5 77.78 74.5 H69.58 Q67.12 74.5 67.12 72.04 Z"/>
+          <path fill="#3478F6" d="M42.52 50.72 L72.04 33.5 Q73.68 32.68 75.32 33.5 L78.6 35.96 Q80.24 36.78 80.24 39.24 V43.34 Q80.24 44.98 78.6 45.8 L55.64 58.92 Q54 59.74 52.36 58.92 L43.34 54 Q41.7 53.18 41.7 51.54 Q41.7 50.72 42.52 50.72 Z"/>
+        </svg>
+        <span class="brand-name">Magic<span>Modus</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Разделы">
+        <a href="#modules" data-i18n="navModules">Модули</a>
+        <a href="#install" data-i18n="navInstall">Установка</a>
+        <a href="#changelog" data-i18n="navChangelog">Обновления</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="chip-btn" id="themeToggle" aria-label="Сменить тему">☀</button>
+        <button type="button" class="chip-btn" id="langToggle" aria-label="Switch language">EN</button>
+        <a class="btn btn-primary btn-sm" id="navDownload" href="https://github.com/Haradreamer/MagicModus-app/releases/download/v1.1.2/MagicModus-1.1.2-B559.apk" data-i18n="navDownload">Скачать APK</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span data-i18n="eyebrow">HONOR / MagicOS · Без root · Модульная система</span>
+          </div>
+          <h1 data-i18n="heroTitle">Ваш HONOR.<br /><span>Ваши правила.</span></h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Magic Capsule, Always-On, жесты с Circle to Search и Gemini, скрытые настройки через Shizuku, виджеты, AutoClick и Commandor — всё в одном лёгком приложении. Включайте только те модули, которые нужны именно вам.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" id="heroDownload" href="https://github.com/Haradreamer/MagicModus-app/releases/download/v1.1.2/MagicModus-1.1.2-B559.apk">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="downloadBtn">Скачать APK</span>
+              <span class="ver-badge" id="heroVersion">v1.1.2</span>
+            </a>
+            <a class="btn btn-glass btn-lg" href="https://github.com/Haradreamer/MagicModus-app/releases" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-glass btn-lg" href="https://t.me/isle_universal" target="_blank" rel="noopener">Telegram</a>
+          </div>
+
+          <div class="meta-pills">
+            <span class="meta-pill">Android 10+ / MagicOS</span>
+            <span class="meta-pill" data-i18n="pillNoRoot">Без root</span>
+            <span class="meta-pill" data-i18n="pillShizuku">Поддержка Shizuku</span>
+            <span class="meta-pill" data-i18n="pillUpdate">Автообновление</span>
+            <span class="meta-pill">RU / EN</span>
+          </div>
+        </div>
+
+        <!-- Phone Showcase -->
+        <div class="hero-phone-col">
+          <div class="phone-bezel">
+            <div class="phone-screen">
+              <img id="phoneImg" src="assets/screen-home.png" alt="MagicModus на смартфоне HONOR" width="600" height="1304" />
+              <button type="button" class="zoom-pill" id="openLightbox" aria-label="Увеличить">
+                <span data-i18n="zoomBtn">Увеличить</span>
+              </button>
+            </div>
+          </div>
+          <div class="screen-tabs" role="tablist" aria-label="Экраны приложения">
+            <button type="button" class="s-tab active" data-src="assets/screen-home.png" data-idx="0" data-i18n="tabHome">Главная</button>
+            <button type="button" class="s-tab" data-src="assets/screen-hidden.png" data-idx="1" data-i18n="tabHidden">Скрытые</button>
+            <button type="button" class="s-tab" data-src="assets/screen-gestures.png" data-idx="2" data-i18n="tabGestures">Жесты</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules Bento -->
+    <section class="section" id="modules">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i18n="modTitle">Шесть модулей — одно приложение</h2>
+          <p data-i18n="modSub">Каждый модуль включается отдельно и запрашивает только те разрешения, которые реально нужны для его работы.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card">
+            <div class="card-ic">✦</div>
+            <h3 data-i18n="m1Title">Magic Capsule и бейджи</h3>
+            <p data-i18n="m1Desc">Уведомления выбранных приложений прямо в штатной Magic Capsule, настраиваемая подсветка вокруг капсулы, счётчики на иконках и история уведомлений.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-ic">☾</div>
+            <h3 data-i18n="m2Title">Always-On Display</h3>
+            <p data-i18n="m2Desc">Рамки, эффекты и анимации уведомлений на AOD с визуальным редактором, а также три постоянных режима AOD через Shizuku.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-ic">⌘</div>
+            <h3 data-i18n="m3Title">Жесты, Circle to Search и голос</h3>
+            <p data-i18n="m3Desc">Свои зоны нажатий и свайпов, замена YOYO на Circle to Search, двойное нажатие питания для Gemini, переключение треков громкостью, AI/Camera Button и 30 офлайн-голосовых команд.</p>
+          </article>
+
+          <article class="card card-accent">
+            <div class="card-ic">⚙</div>
+            <h3 data-i18n="m4Title">Скрытые настройки без root</h3>
+            <p data-i18n="m4Desc">Выбор 2G/3G/4G/5G для каждой SIM, частный DNS (с блокировкой рекламы), защита GPS от глушилок, снижение ШИМ / DC Dimming, частота экрана и лимит заряда 95% с сохранением после перезагрузки.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-ic">◈</div>
+            <h3 data-i18n="m5Title">Виджеты Liquid Glass и плитки</h3>
+            <p data-i18n="m5Desc">8 виджетов на рабочий стол — Сеть (дБм), GPS / A-GPS (дБ-Гц), Комбо и двойной SIM 1 + SIM 2 в стилях Минимализм, Матовое стекло и Liquid Glass, плюс быстрые плитки в шторке.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-ic">⚡</div>
+            <h3 data-i18n="m6Title">AutoClick и Commandor</h3>
+            <p data-i18n="m6Desc">AutoFace (автоподтверждение после распознавания лица), помощь при установке APK, запуск музыки при подключении наушников, смена языка приложений и ADB-терминал через Shizuku.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section class="section" id="install">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i18n="instTitle">Установка за 2 минуты</h2>
+          <p data-i18n="instSub">Подписанный официальный APK для смартфонов HONOR на Android 10+ / MagicOS. Root-права не требуются.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3 data-i18n="s1Title">Скачайте APK</h3>
+            <p data-i18n="s1Desc">Нажмите «Скачать APK» выше или откройте прямую ссылку <code>magicmodus.vercel.app/download.html</code> прямо на смартфоне.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3 data-i18n="s2Title">Включите нужные модули</h3>
+            <p data-i18n="s2Desc">Установите файл, откройте MagicModus, активируйте только нужные разделы и выдайте запрошенные ими разрешения.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3 data-i18n="s3Title">Подключите Shizuku (по желанию)</h3>
+            <p data-i18n="s3Desc">Для «Скрытых настроек», Commandor и кнопки питания подключите Shizuku через беспроводную отладку — в приложении есть пошаговая кнопка.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Changelog -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i18n="chgTitle">Последние обновления</h2>
+          <p data-i18n="chgSub">Синхронизируется автоматически с GitHub Releases. Обновлять приложение можно прямо внутри: Настройки → Обновить.</p>
+        </div>
+        <div class="changelog-list" id="changelogList">
+          <article class="rel-card">
+            <div class="rel-head">
+              <strong>MagicModus 1.1.2 (B559)</strong>
+              <span class="rel-date">25.12.2026</span>
+            </div>
+            <ul>
+              <li>Скрытые настройки без root через Shizuku: 3 постоянных режима AOD, снижение ШИМ / DC Dimming, выбор 2G/3G/4G/5G для каждой SIM, частный DNS с блокировкой рекламы, защита GPS от помех и лимит заряда 95%.</li>
+              <li>Жесты и кнопки: стабильное удержание нижней полоски вместо YOYO, быстрый запуск Circle to Search и назначение двойного нажатия питания через Shizuku.</li>
+              <li>Интерфейс и плитки: обновлённые вкладки Скрытых настроек под разный DPI и увеличенные значки быстрых плиток GPS и Сеть.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <h2 data-i18n="faqTitle">Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="q1">Нужен ли root для MagicModus?</summary>
+            <p data-i18n="a1">Нет. Большинство модулей (Magic Capsule, Always-On, Жесты, AutoFace, виджеты) работают со стандартными разрешениями Android. Для «Скрытых настроек» и Commandor используется Shizuku без root.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="q2">На каких моделях HONOR работает приложение?</summary>
+            <p data-i18n="a2">На смартфонах HONOR с MagicOS (Global и CN-прошивки, Android 10+). Набор доступных функций зависит от конкретной модели, региона и версии MagicOS — приложение само определяет поддерживаемые параметры.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="q3">Как обновлять MagicModus?</summary>
+            <p data-i18n="a3">Прямо внутри приложения через «Настройки → Обновить» либо скачивая свежий подписанный APK с этого сайта или из GitHub Releases поверх установленной версии.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="q4">Куда сообщить об ошибке или предложить идею?</summary>
+            <p data-i18n="a4">В GitHub Issues репозитория MagicModus-app или в Telegram-сообщество. Укажите модель HONOR, регион прошивки (Global/CN), версию MagicOS и номер сборки.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>MagicModus</strong> · <span data-i18n="footerNote">Неофициальный проект для HONOR / MagicOS от Haradreamer</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Haradreamer/MagicModus-app" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://haradreamer.github.io/MagicModus-app/" target="_blank" rel="noopener" data-i18n="mirrorLink">Зеркало (GitHub Pages)</a>
+        <a href="https://t.me/isle_universal" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://t.tb.ru/pm_short/7fvpgCOoZVX" target="_blank" rel="noopener" data-i18n="donateLink">Поддержать</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Закрыть">✕</button>
+    <img id="lbImg" src="assets/screen-home.png" alt="" />
+  </div>
+
+  <script src="app.js" defer></script>
+  <script>
+    if (location.hostname.endsWith('.vercel.app')) {
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      var s = document.createElement('script');
+      s.defer = true;
+      s.src = '/_vercel/insights/script.js';
+      document.head.appendChild(s);
+    }
+  </script>
+</body>
+</html>

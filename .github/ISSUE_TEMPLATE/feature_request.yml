@@ -1,0 +1,16 @@
+name: "💡 Предложить функцию / Feature Request"
+description: "Предложить новую возможность для MagicModus / Suggest a feature"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Описание идеи / Feature description"
+      placeholder: "Какую функцию или улучшение хотелось бы добавить?"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Модель HONOR и версия MagicOS / Model & MagicOS"
+      placeholder: "Опционально"

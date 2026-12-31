@@ -1,0 +1,45 @@
+name: Sync Latest MagicModus APK & Site
+
+on:
+  release:
+    types: [published, edited, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-magicmodus-site
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync latest APK & landing metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/sync_latest.py
+
+      - name: Commit & push synced site files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain docs/)" ]; then
+            TAG=$(python -c "import json; print(json.load(open('docs/latest.json'))['tag'])")
+            git add docs/latest.json docs/download.html docs/index.html docs/sitemap.xml
+            git commit -m "chore(site): auto-sync landing & download link to ${TAG}"
+            git pull --rebase origin main
+            git push origin main
+          fi
