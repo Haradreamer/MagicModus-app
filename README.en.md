@@ -5,7 +5,7 @@
 <h1>MagicModus</h1>
 
 <p><strong>Your device. Your rules.</strong><br/>
-Magic Capsule, Always-On Display, Circle to Search &amp; Gemini gestures, rootless Hidden Settings via Shizuku, Liquid Glass widgets, AutoClick, and Commandor — in one app for HONOR / MagicOS.</p>
+Magic Capsule, Always-On Display, Circle to Search &amp; Gemini gestures, rootless Hidden Settings via Shizuku, customizable widgets, AutoClick, and Commandor — in one app for HONOR / MagicOS.</p>
 
 <p>
   <a href="https://github.com/Haradreamer/MagicModus-app/releases/latest">
@@ -42,7 +42,7 @@ Magic Capsule, Always-On Display, Circle to Search &amp; Gemini gestures, rootle
 - **Always-On Display:** custom notification frames/animations with a visual editor + three persistent AOD modes via Shizuku.
 - **Gestures, Buttons & Voice:** custom tap/swipe zones, Circle to Search instead of YOYO, double-press power button for Gemini, volume track switching, AI/Camera Button, and up to 30 offline voice commands.
 - **Rootless Hidden Settings (Shizuku):** per-SIM 2G/3G/4G/5G selection, Private DNS (ad-block profiles), GPS interference protection, PWM / DC Dimming, refresh rate, 95% charge limit persisting after reboot, and System UI Tuner.
-- **Widgets & Tiles:** 8 Network (dBm) / GPS (dB-Hz) / dual SIM 1+2 widgets in Minimal, Frosted, and Liquid Glass styles + Quick Settings tiles.
+- **Widgets & Tiles:** 8 Network (dBm) / GPS (dB-Hz) / dual SIM 1+2 widgets with customizable style, transparency, and corner radius + Quick Settings tiles.
 - **AutoClick & Commandor:** AutoFace, APK installer helper, headphone music auto-play, per-app languages, package manager, and ADB terminal via Shizuku.
 
 ## 📥 Installation
