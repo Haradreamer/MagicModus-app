@@ -77,4 +77,4 @@ Magic Capsule, Always-On Display, жесты (Circle to Search, Gemini), скр�
 ## 💬 Обратная связь и поддержка
 
 - 💬 **Вопросы и баги:** [Telegram](https://t.me/isle_universal) или [GitHub Issues](https://github.com/Haradreamer/MagicModus-app/issues) *(укажите модель HONOR, регион прошивки Global/CN, версию MagicOS и номер сборки)*.
-- ☕ **Поддержать разработку:** [добровольный донат](https://t.tb.ru/pm_short/7fvpgCOoZVX) (или ⭐ поставьте звезду репозиторию на GitHub).
+- ☕ **Поддержать разработку:** [CloudTips (чаевые картой / СБП)](https://pay.cloudtips.ru/p/d92762ae) (или ⭐ поставьте звезду репозиторию на GitHub).
