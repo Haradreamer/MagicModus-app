@@ -25,7 +25,9 @@ Magic Capsule, Always-On Display, жесты (Circle to Search, Gemini), скр�
   &nbsp;·&nbsp;
   <a href="https://github.com/Haradreamer/MagicModus-app/releases/latest"><strong>📥 Скачать APK</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://t.me/isle_universal"><strong>💬 Telegram</strong></a>
+  <a href="https://t.me/haradreamer_dev"><strong>📢 Канал</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/haradreamer_chat/2"><strong>💬 Чат</strong></a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Что нового</a>
   &nbsp;·&nbsp;
@@ -76,5 +78,5 @@ Magic Capsule, Always-On Display, жесты (Circle to Search, Gemini), скр�
 
 ## 💬 Обратная связь и поддержка
 
-- 💬 **Вопросы и баги:** [Telegram](https://t.me/isle_universal) или [GitHub Issues](https://github.com/Haradreamer/MagicModus-app/issues) *(укажите модель HONOR, регион прошивки Global/CN, версию MagicOS и номер сборки)*.
+- 💬 **Вопросы и баги:** [Чат MagicModus в Telegram](https://t.me/haradreamer_chat/2), [Канал релизов](https://t.me/haradreamer_dev) или [GitHub Issues](https://github.com/Haradreamer/MagicModus-app/issues) *(укажите модель HONOR, регион прошивки Global/CN, версию MagicOS и номер сборки)*.
 - ☕ **Поддержать разработку:** [CloudTips (чаевые картой / СБП)](https://pay.cloudtips.ru/p/d92762ae) (или ⭐ поставьте звезду репозиторию на GitHub).

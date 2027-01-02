@@ -25,7 +25,9 @@ Magic Capsule, Always-On Display, Circle to Search &amp; Gemini gestures, rootle
   &nbsp;·&nbsp;
   <a href="https://github.com/Haradreamer/MagicModus-app/releases/latest"><strong>📥 Download APK</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://t.me/isle_universal"><strong>💬 Telegram</strong></a>
+  <a href="https://t.me/haradreamer_dev"><strong>📢 Channel</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/haradreamer_chat/2"><strong>💬 Chat</strong></a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp;
